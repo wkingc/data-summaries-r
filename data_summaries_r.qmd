@@ -1,7 +1,7 @@
 ---
 title: "Data Summaries in R"
 author: "Wade K. Copeland"
-date: last-modified
+date: today
 date-format: "MMMM DD, YYYY"
 output-file: index.html
 bibliography: references.bib
@@ -477,7 +477,7 @@ setMethod(
         
         dquantile <- function(x, probs){
             sx <- sort(x)
-            pos <- round(probs*length(x))
+            pos <- max(1L, round(probs * length(sx)))
             return(sx[pos])
         }
         

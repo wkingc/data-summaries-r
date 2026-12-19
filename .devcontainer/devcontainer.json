@@ -1,0 +1,21 @@
+{
+  "name": "Data Summaries in R",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "remoteUser": "vscode",
+  "postCreateCommand": "Rscript -e 'renv::restore(prompt = FALSE)'",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "r.libPaths": ["/usr/local/lib/R/site-library"]
+      },
+      "extensions": [
+        "openai.chatgpt",
+        "quarto.quarto",
+        "REditorSupport.r",
+        "ms-vscode.live-server"
+      ]
+    }
+  }
+}
